@@ -1,0 +1,13 @@
+# IDE
+.vscode/
+.claude/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Test junk
+test.cpp
+test.exe
+test.py
