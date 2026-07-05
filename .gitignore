@@ -7,6 +7,11 @@ __pycache__/
 *.py[cod]
 *.pyo
 
+# PyInstaller
+build/
+dist/
+*.spec
+
 # Test junk
 test.cpp
 test.exe
